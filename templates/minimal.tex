@@ -1,0 +1,60 @@
+\documentclass[10pt, letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{left=0.55in, top=0.45in, right=0.55in, bottom=0.45in}
+\usepackage{lmodern}
+\usepackage{fontawesome5}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+
+\hypersetup{colorlinks=false, hidelinks}
+\definecolor{entryshade}{HTML}{F8F8F8}
+\newtcolorbox{entryheader}{
+    colback=entryshade,
+    colframe=white,
+    arc=0pt,
+    outer arc=0pt,
+    boxrule=0pt,
+    top=2pt,
+    bottom=2pt,
+    left=2pt,
+    right=2pt,
+    width=\linewidth,
+    sharp corners,
+    nobeforeafter
+}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\newcommand{\sectionwithicon}[2]{%
+    \section{\texorpdfstring{\makebox[1.3em][l]{#1}#2}{#2}}%
+}
+\setlist[itemize]{leftmargin=0.16in, nosep, topsep=2pt}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{center}
+    {\fontsize{21}{24}\selectfont __FULL_NAME__} \\
+    \vspace{4pt}
+    \small
+    __LOCATION__ \quad | \quad \href{__LINKEDIN_URL__}{__LINKEDIN_LABEL__} \quad | \quad __PHONE__ \quad | \quad \href{__EMAIL_URL__}{__EMAIL__} \quad | \quad \href{__GITHUB_URL__}{__GITHUB_LABEL__}
+\end{center}
+
+\sectionwithicon{\faGraduationCap}{Education}
+__EDUCATION_SECTION__
+
+\sectionwithicon{\faTools}{Skills}
+__SKILLS_SECTION__
+
+\sectionwithicon{\faBriefcase}{Experience}
+__EXPERIENCE_SECTION__
+
+\sectionwithicon{\faFileCode[regular]}{Projects}
+__PROJECTS_SECTION__
+
+\end{document}

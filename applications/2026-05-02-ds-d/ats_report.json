@@ -1,0 +1,16 @@
+{
+  "score": 50,
+  "matched_keywords": [
+    "role"
+  ],
+  "missing_keywords": [
+    "target"
+  ],
+  "strongest_matches": [
+    "role"
+  ],
+  "recommendations": [
+    "Add explicit evidence for: target.",
+    "Bring more of the job's exact technical vocabulary into bullet points and summary."
+  ]
+}

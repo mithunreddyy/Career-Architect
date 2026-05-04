@@ -1,0 +1,97 @@
+\documentclass[10pt, letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{left=0.5in, top=0.4in, right=0.5in, bottom=0.4in}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{fontawesome5}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+
+\hypersetup{colorlinks=false, hidelinks}
+
+\newtcolorbox{entryheader}{
+    colback=gray!15,
+    colframe=white,
+    arc=0pt,
+    outer arc=0pt,
+    boxrule=0pt,
+    top=2pt,
+    bottom=2pt,
+    left=2pt,
+    right=2pt,
+    width=\linewidth,
+    sharp corners,
+    nobeforeafter
+}
+
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\newcommand{\sectionwithicon}[2]{%
+    \section{\texorpdfstring{\makebox[1.5em][l]{#1}#2}{#2}}%
+}
+\setlist[itemize]{leftmargin=0.15in, nosep, topsep=2pt}
+
+\begin{document}
+\pagestyle{empty}
+
+\begin{center}
+    {\fontsize{22}{26}\selectfont Your Name} \\
+    \vspace{5pt}
+    \small
+    \faMapMarker* \space City, Country \quad
+    \faLinkedin \space \href{https://linkedin.com/in/you}{you} \quad
+    \faPhone \space +1 234 567 8901 \quad
+    \faEnvelope[regular] \space \href{mailto:your@email.com}{your@email.com} \quad
+    \faGithub \space \href{https://github.com/you}{you}
+\end{center}
+
+\sectionwithicon{\faGraduationCap}{Education}
+\begin{entryheader}
+    \textbf{Example University - Hyderabad, India} \hfill 2017 - 2021
+\end{entryheader}
+Bachelor of Technology in Computer Science
+\begin{itemize}
+    \item Coursework: Data Structures, Distributed Systems, Databases, Machine Learning, Cloud Computing
+\end{itemize}
+
+\sectionwithicon{\faTools}{Skills}
+\begin{itemize}
+    \item \textbf{Languages:} python, TypeScript
+    \item \textbf{Applied AI:} llm, rag
+    \item \textbf{Platform and Data:} postgres, docker, aws
+    \item \textbf{Product Engineering:} fastapi, observability, Distributed systems, AI application development, Product-minded execution
+\end{itemize}
+
+\sectionwithicon{\faBriefcase}{Experience}
+\begin{entryheader}
+    \textbf{General Resume} \hfill Dates available on request
+\end{entryheader}
+\begin{itemize}
+    \item architected and delivered internal developer tooling that reduced onboarding time by 45\% across multiple engineering teams.
+    \item drove end-to-end backend API and workflow automation projects using Python, FastAPI, Postgres, and Docker.
+    \item raised decision throughput for release confidence by introducing test automation, observability dashboards, and incident playbooks.
+\end{itemize}
+
+\begin{entryheader}
+    \textbf{General Resume} \hfill Dates available on request
+\end{entryheader}
+\begin{itemize}
+    \item designed and launched retrieval and ranking workflows for AI applications, including job matching, semantic search, and structured prompting.
+    \item Partnered with product and design peers to ship user-facing automation features with measurable adoption.
+\end{itemize}
+
+\sectionwithicon{\faFileCode[regular]}{Projects}
+\begin{entryheader}
+    \textbf{Ai Application Pipeline} \hfill Selected Work
+\end{entryheader}
+\begin{itemize}
+    \item architected and delivered a local-first pipeline that parses job descriptions, retrieves relevant experience, and generates tailored application materials.
+    \item Designed scoring logic for ATS alignment using keyword coverage, responsibility overlap, and title alignment.
+\end{itemize}
+
+\end{document}

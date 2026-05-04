@@ -1,0 +1,38 @@
+{
+  "full_name": "Your Name",
+  "email": "your@email.com",
+  "phone": "+1 234 567 8901",
+  "location": "City, Country",
+  "linkedin": "https://linkedin.com/in/you",
+  "github": "https://github.com/you",
+  "summary": "Engineer who builds reliable products, internal platforms, and AI-enabled tooling with measurable business impact.",
+  "target_titles": [
+    "Senior Software Engineer",
+    "Founding Engineer",
+    "AI Engineer"
+  ],
+  "core_strengths": [
+    "Python",
+    "TypeScript",
+    "Distributed systems",
+    "AI application development",
+    "Product-minded execution"
+  ],
+  "education": [
+    {
+      "institution": "Example University",
+      "degree": "Bachelor of Technology in Computer Science",
+      "location": "Hyderabad, India",
+      "date_range": "2017 - 2021",
+      "details": [
+        "Coursework: Data Structures, Distributed Systems, Databases, Machine Learning, Cloud Computing"
+      ]
+    }
+  ],
+  "preferences": {
+    "language": "en",
+    "resume_style": "modern_builder",
+    "tone": "professional",
+    "template": "default"
+  }
+}

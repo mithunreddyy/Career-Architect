@@ -1,0 +1,37 @@
+{
+  "source_name": "stdin",
+  "title": "pbpaste | python3 scripts/career.py apply",
+  "company": "Target Company",
+  "location": "Not specified",
+  "raw_text": "pbpaste | python3 scripts/career.py apply\n",
+  "cleaned_text": "pbpaste | python3 scripts/career.py apply",
+  "summary": "pbpaste | python3 scripts/career.py apply at Target Company emphasizes pbpaste | python3 scripts/career.py apply and expects candidates who can pbpaste | python3 scripts/career.py apply. Core skill signals: python.",
+  "responsibilities": [
+    "pbpaste | python3 scripts/career.py apply"
+  ],
+  "requirements": [
+    "pbpaste | python3 scripts/career.py apply"
+  ],
+  "skills": [
+    "python"
+  ],
+  "keywords": [
+    "apply",
+    "pbpaste",
+    "python3",
+    "scripts/career.py",
+    "python"
+  ],
+  "seniority": "mid",
+  "category": "engineering",
+  "company_type": "scale-up",
+  "years_experience": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "lines": [
+        "pbpaste | python3 scripts/career.py apply"
+      ]
+    }
+  ]
+}

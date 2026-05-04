@@ -1,0 +1,19 @@
+{
+  "score": 21,
+  "matched_keywords": [
+    "python"
+  ],
+  "missing_keywords": [
+    "apply",
+    "pbpaste",
+    "python3",
+    "scripts/career.py"
+  ],
+  "strongest_matches": [
+    "python"
+  ],
+  "recommendations": [
+    "Add explicit evidence for: apply, pbpaste, python3, scripts/career.py.",
+    "Bring more of the job's exact technical vocabulary into bullet points and summary."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "source_name": "stdin",
+  "title": "Senior AI Engineer",
+  "company": "the role:",
+  "location": "Remote",
+  "raw_text": "Senior AI Engineer\nRemote\n\nAbout the role:\n- Build AI-powered workflow automation products.\n- Own Python services, retrieval pipelines, and production APIs.\n\nRequirements:\n- 5+ years of software engineering experience.\n- Strong Python, FastAPI, Docker, AWS, and Postgres experience.\n- Experience with LLM applications, RAG, and observability.\n",
+  "cleaned_text": "Senior AI Engineer\nRemote\n\nAbout the role:\n- Build AI-powered workflow automation products.\n- Own Python services, retrieval pipelines, and production APIs.\n\nRequirements:\n- 5+ years of software engineering experience.\n- Strong Python, FastAPI, Docker, AWS, and Postgres experience.\n- Experience with LLM applications, RAG, and observability.",
+  "summary": "Senior AI Engineer at the role: emphasizes own python services, retrieval pipelines, and production apis. and expects candidates who can strong python, fastapi, docker, aws, and postgres experience.. Core skill signals: python, fastapi, postgres, docker, aws.",
+  "responsibilities": [
+    "Own Python services, retrieval pipelines, and production APIs.",
+    "Strong Python, FastAPI, Docker, AWS, and Postgres experience.",
+    "Build AI-powered workflow automation products.",
+    "5+ years of software engineering experience.",
+    "Experience with LLM applications, RAG, and observability.",
+    "Senior AI Engineer"
+  ],
+  "requirements": [
+    "Strong Python, FastAPI, Docker, AWS, and Postgres experience.",
+    "5+ years of software engineering experience.",
+    "Experience with LLM applications, RAG, and observability."
+  ],
+  "skills": [
+    "python",
+    "fastapi",
+    "postgres",
+    "docker",
+    "aws",
+    "llm",
+    "rag",
+    "observability"
+  ],
+  "keywords": [
+    "5+",
+    "ai",
+    "applications",
+    "aws",
+    "docker",
+    "experience",
+    "fastapi",
+    "llm",
+    "python",
+    "ai-powered",
+    "apis",
+    "automation",
+    "engineer",
+    "engineering",
+    "observability",
+    "postgres",
+    "rag",
+    "senior"
+  ],
+  "seniority": "senior",
+  "category": "engineering",
+  "company_type": "scale-up",
+  "years_experience": 5,
+  "sections": [
+    {
+      "heading": "Overview",
+      "lines": [
+        "Senior AI Engineer",
+        "Remote"
+      ]
+    },
+    {
+      "heading": "About the role",
+      "lines": [
+        "- Build AI-powered workflow automation products.",
+        "- Own Python services, retrieval pipelines, and production APIs."
+      ]
+    },
+    {
+      "heading": "Requirements",
+      "lines": [
+        "- 5+ years of software engineering experience.",
+        "- Strong Python, FastAPI, Docker, AWS, and Postgres experience.",
+        "- Experience with LLM applications, RAG, and observability."
+      ]
+    }
+  ]
+}

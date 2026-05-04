@@ -1,0 +1,20 @@
+{
+  "basics": {
+    "name": "Your Name",
+    "email": "your@email.com",
+    "phone": "+1 234 567 8901",
+    "location": "City, Country",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://linkedin.com/in/you"
+      },
+      {
+        "network": "GitHub",
+        "url": "https://github.com/you"
+      }
+    ],
+    "summary": "Engineer who builds reliable products, internal platforms, and AI-enabled tooling with measurable business impact."
+  },
+  "resume_text": "Your Name\n\nyour@email.com | +1 234 567 8901 | City, Country\nhttps://linkedin.com/in/you | https://github.com/you\n\nProfessional Summary\n\nYour Name is an engineer focused on Python, TypeScript, Distributed systems, with evidence across product delivery and measurable impact. This resume is tuned for a mid engineering opportunity with experience that maps cleanly to the role.\n\nCore Skills\n\n**Languages:** Python, TypeScript\n**Applied AI:** LLM, RAG, NLP\n**Platform and Data:** Postgres, Docker, AWS\n**Product Engineering:** Distributed Systems, AI application development, Product-minded execution, FastAPI, Observability, Evaluation, ATS scoring, Retrieval\n\nProfessional Experience\n\nSenior Software Engineer | Platform and Automation Team\nRemote | Jan 2022 - Present\nTech: Python, FastAPI, Postgres, Docker, AWS, Observability\narchitected and delivered internal developer tooling that reduced onboarding time by 45% across multiple engineering teams.\ndrove end-to-end backend API and workflow automation projects using Python, FastAPI, Postgres, and Docker.\nraised decision throughput for release confidence by introducing test automation, observability dashboards, and incident playbooks.\n\nAI Product Delivery | Applied AI Initiatives\nRemote | 2023 - Present\nTech: LLM, RAG, NLP, Python, Evaluation\ndesigned and launched retrieval and ranking workflows for AI applications, including job matching, semantic search, and structured prompting.\nPartnered with product and design peers to ship user-facing automation features with measurable adoption.\n\nSelected Projects\n\nAI Application Pipeline\n2025 - Present\nTech: Python, ATS scoring, Retrieval, LaTeX, CLI automation\narchitected and delivered a local-first pipeline that parses job descriptions, retrieves relevant experience, and generates tailored application materials.\nDesigned scoring logic for ATS alignment using keyword coverage, responsibility overlap, and title alignment.\n\nEducation\n\nExample University\nBachelor of Technology in Computer Science | Hyderabad, India | 2017 - 2021\nCoursework: Data Structures, Distributed Systems, Databases, Machine Learning, Cloud Computing"
+}

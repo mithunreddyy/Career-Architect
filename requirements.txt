@@ -1,0 +1,49 @@
+# =============================================================================
+# Career Architect OSS – Requirements
+# =============================================================================
+# Python >= 3.11 required (see pyproject.toml).
+#
+# CORE RUNTIME
+# The pipeline uses the Python standard library only. No third-party packages
+# are required to run `scripts/career.py apply`, `build`, `ats`, etc.
+#
+# OPTIONAL EXTRAS
+# Install the groups you need with:
+#   pip install -r requirements.txt          # everything below
+#   pip install streamlit                    # dashboard only
+#   pip install -r requirements-dev.txt      # dev + test tools only
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# [optional] Streamlit dashboard  (app.py)
+# ---------------------------------------------------------------------------
+streamlit>=1.35.0
+starlette<0.45.0  # Required to prevent import errors in Streamlit middleware
+
+# ---------------------------------------------------------------------------
+# [optional] Local AI rewriting via Ollama HTTP client
+# Set env vars to activate:
+#   CAREER_ARCHITECT_USE_OLLAMA=1
+#   CAREER_ARCHITECT_OLLAMA_MODEL=llama3.1
+#   CAREER_ARCHITECT_OLLAMA_URL=http://localhost:11434/api/generate
+#
+# The requests library is the only runtime dep for Ollama support.
+# ---------------------------------------------------------------------------
+requests>=2.32.0
+
+# ---------------------------------------------------------------------------
+# [optional] Richer HTML scraping (used by scraper.py when available)
+# Falls back to stdlib html/re when not installed.
+# ---------------------------------------------------------------------------
+beautifulsoup4>=4.12.0
+lxml>=5.2.0
+
+# ---------------------------------------------------------------------------
+# [dev / test] Development and quality tooling
+# ---------------------------------------------------------------------------
+pytest>=8.2.0
+pytest-cov>=5.0.0
+ruff>=0.4.0
+mypy>=1.10.0
+types-requests>=2.32.0
+types-beautifulsoup4>=4.12.0

@@ -1,0 +1,35 @@
+{
+  "score": 92,
+  "matched_keywords": [
+    "python",
+    "fastapi",
+    "postgres",
+    "docker",
+    "aws",
+    "llm",
+    "rag",
+    "observability",
+    "5+",
+    "ai",
+    "applications",
+    "experience",
+    "automation",
+    "engineer",
+    "engineering"
+  ],
+  "missing_keywords": [
+    "ai-powered",
+    "apis"
+  ],
+  "strongest_matches": [
+    "python",
+    "fastapi",
+    "postgres",
+    "docker",
+    "aws"
+  ],
+  "recommendations": [
+    "Add explicit evidence for: ai-powered, apis.",
+    "Show seniority evidence that supports a 5+ year expectation."
+  ]
+}

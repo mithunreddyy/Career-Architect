@@ -1,0 +1,28 @@
+{
+  "source_name": "dashboard-paste",
+  "title": "Target Role",
+  "company": "Target Company",
+  "location": "Not specified",
+  "raw_text": "ds",
+  "cleaned_text": "ds",
+  "summary": "Target Role at Target Company emphasizes deliver meaningful outcomes and expects candidates who can bring relevant experience. Core skill signals: strong engineering fundamentals.",
+  "responsibilities": [],
+  "requirements": [],
+  "skills": [],
+  "keywords": [
+    "role",
+    "target"
+  ],
+  "seniority": "mid",
+  "category": "engineering",
+  "company_type": "scale-up",
+  "years_experience": null,
+  "sections": [
+    {
+      "heading": "Overview",
+      "lines": [
+        "ds"
+      ]
+    }
+  ]
+}

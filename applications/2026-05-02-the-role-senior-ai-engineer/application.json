@@ -1,0 +1,21 @@
+{
+  "application_id": "2026-05-02-the-role-senior-ai-engineer",
+  "created_at": "2026-05-02T11:50:27.978588+00:00",
+  "company": "the role:",
+  "role": "Senior AI Engineer",
+  "folder_name": "2026-05-02-the-role-senior-ai-engineer",
+  "folder_path": "/Users/mithunreddy/Documents/mithun/AIprojects/career-architect-oss/applications/2026-05-02-the-role-senior-ai-engineer",
+  "category": "engineering",
+  "company_type": "scale-up",
+  "ats_score": 92,
+  "top_skills": [
+    "python",
+    "fastapi",
+    "postgres",
+    "docker",
+    "aws",
+    "llm",
+    "rag",
+    "observability"
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "entry": {
+      "entry_id": "general-resume-1",
+      "source_kind": "resume",
+      "source_name": "general-resume.md",
+      "title": "General Resume",
+      "section": "Senior Software Engineer",
+      "text": "Built internal developer tooling that reduced onboarding time by 45% across multiple engineering teams. Led backend API and workflow automation projects using Python, FastAPI, Postgres, and Docker. Improved release confidence by introducing test automation, observability dashboards, and incident playbooks.",
+      "bullets": [
+        "Built internal developer tooling that reduced onboarding time by 45% across multiple engineering teams.",
+        "Led backend API and workflow automation projects using Python, FastAPI, Postgres, and Docker.",
+        "Improved release confidence by introducing test automation, observability dashboards, and incident playbooks."
+      ],
+      "skills": [
+        "python",
+        "fastapi",
+        "postgres",
+        "docker"
+      ],
+      "tags": [
+        "Senior Software Engineer",
+        "python",
+        "fastapi",
+        "postgres",
+        "docker",
+        "resume"
+      ]
+    },
+    "score": 11.2602,
+    "overlap_keywords": [
+      "python",
+      "fastapi",
+      "postgres",
+      "docker",
+      "observability",
+      "automation"
+    ],
+    "rationale": "Evidence overlaps with python, fastapi, postgres, docker."
+  },
+  {
+    "entry": {
+      "entry_id": "general-resume-2",
+      "source_kind": "resume",
+      "source_name": "general-resume.md",
+      "title": "General Resume",
+      "section": "AI Product Delivery",
+      "text": "Created retrieval and ranking workflows for AI applications, including job matching, semantic search, and structured prompting. Partnered with product and design peers to ship user-facing automation features with measurable adoption.",
+      "bullets": [
+        "Created retrieval and ranking workflows for AI applications, including job matching, semantic search, and structured prompting.",
+        "Partnered with product and design peers to ship user-facing automation features with measurable adoption."
+      ],
+      "skills": [],
+      "tags": [
+        "AI Product Delivery",
+        "resume"
+      ]
+    },
+    "score": 2.4451,
+    "overlap_keywords": [
+      "ai",
+      "applications",
+      "automation"
+    ],
+    "rationale": "Evidence overlaps with ai, applications, automation."
+  },
+  {
+    "entry": {
+      "entry_id": "ai-application-pipeline-1",
+      "source_kind": "project",
+      "source_name": "ai-application-pipeline.md",
+      "title": "Ai Application Pipeline",
+      "section": "Project Overview",
+      "text": "Built a local-first pipeline that parses job descriptions, retrieves relevant experience, and generates tailored application materials. Designed scoring logic for ATS alignment using keyword coverage, responsibility overlap, and title alignment. Structured the codebase for extensibility with parser, retrieval, generation, export, and versioning services.",
+      "bullets": [
+        "Built a local-first pipeline that parses job descriptions, retrieves relevant experience, and generates tailored application materials.",
+        "Designed scoring logic for ATS alignment using keyword coverage, responsibility overlap, and title alignment.",
+        "Structured the codebase for extensibility with parser, retrieval, generation, export, and versioning services."
+      ],
+      "skills": [],
+      "tags": [
+        "Project Overview",
+        "project"
+      ]
+    },
+    "score": 1.4404,
+    "overlap_keywords": [
+      "ai",
+      "experience"
+    ],
+    "rationale": "Evidence overlaps with ai, experience."
+  }
+]

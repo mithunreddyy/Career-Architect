@@ -1,0 +1,144 @@
+[
+  {
+    "entry": {
+      "entry_id": "general-resume-1",
+      "source_kind": "resume",
+      "source_name": "general-resume.md",
+      "title": "Senior Software Engineer",
+      "section": "Senior Software Engineer @ Platform and Automation Team | Jan 2022 - Present | Remote",
+      "text": "Built internal developer tooling that reduced onboarding time by 45% across multiple engineering teams. Led backend API and workflow automation projects using Python, FastAPI, Postgres, and Docker. Improved release confidence by introducing test automation, observability dashboards, and incident playbooks.",
+      "bullets": [
+        "Built internal developer tooling that reduced onboarding time by 45% across multiple engineering teams.",
+        "Led backend API and workflow automation projects using Python, FastAPI, Postgres, and Docker.",
+        "Improved release confidence by introducing test automation, observability dashboards, and incident playbooks."
+      ],
+      "skills": [
+        "python",
+        "fastapi",
+        "postgres",
+        "docker",
+        "aws"
+      ],
+      "tags": [
+        "Senior Software Engineer @ Platform and Automation Team | Jan 2022 - Present | Remote",
+        "Platform and Automation Team",
+        "python",
+        "fastapi",
+        "postgres",
+        "docker",
+        "aws",
+        "resume"
+      ],
+      "organization": "Platform and Automation Team",
+      "date_range": "Jan 2022 - Present",
+      "location": "Remote",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "Postgres",
+        "Docker",
+        "AWS",
+        "Observability"
+      ]
+    },
+    "score": 12.008,
+    "overlap_keywords": [
+      "python",
+      "fastapi",
+      "postgres",
+      "docker",
+      "aws",
+      "observability"
+    ],
+    "rationale": "Evidence overlaps with python, fastapi, postgres, docker."
+  },
+  {
+    "entry": {
+      "entry_id": "general-resume-2",
+      "source_kind": "resume",
+      "source_name": "general-resume.md",
+      "title": "AI Product Delivery",
+      "section": "AI Product Delivery @ Applied AI Initiatives | 2023 - Present | Remote",
+      "text": "Created retrieval and ranking workflows for AI applications, including job matching, semantic search, and structured prompting. Partnered with product and design peers to ship user-facing automation features with measurable adoption.",
+      "bullets": [
+        "Created retrieval and ranking workflows for AI applications, including job matching, semantic search, and structured prompting.",
+        "Partnered with product and design peers to ship user-facing automation features with measurable adoption."
+      ],
+      "skills": [
+        "llm",
+        "rag",
+        "nlp",
+        "python"
+      ],
+      "tags": [
+        "AI Product Delivery @ Applied AI Initiatives | 2023 - Present | Remote",
+        "Applied AI Initiatives",
+        "llm",
+        "rag",
+        "nlp",
+        "python",
+        "resume"
+      ],
+      "organization": "Applied AI Initiatives",
+      "date_range": "2023 - Present",
+      "location": "Remote",
+      "tech_stack": [
+        "LLM",
+        "RAG",
+        "NLP",
+        "Python",
+        "Evaluation"
+      ]
+    },
+    "score": 6.9141,
+    "overlap_keywords": [
+      "python",
+      "llm",
+      "rag",
+      "nlp",
+      "ai",
+      "applications"
+    ],
+    "rationale": "Evidence overlaps with python, llm, rag, nlp."
+  },
+  {
+    "entry": {
+      "entry_id": "ai-application-pipeline-1",
+      "source_kind": "project",
+      "source_name": "ai-application-pipeline.md",
+      "title": "AI Application Pipeline",
+      "section": "AI Application Pipeline | 2025 - Present",
+      "text": "Built a local-first pipeline that parses job descriptions, retrieves relevant experience, and generates tailored application materials. Designed scoring logic for ATS alignment using keyword coverage, responsibility overlap, and title alignment. Structured the codebase for extensibility with parser, retrieval, generation, export, and versioning services.",
+      "bullets": [
+        "Built a local-first pipeline that parses job descriptions, retrieves relevant experience, and generates tailored application materials.",
+        "Designed scoring logic for ATS alignment using keyword coverage, responsibility overlap, and title alignment.",
+        "Structured the codebase for extensibility with parser, retrieval, generation, export, and versioning services."
+      ],
+      "skills": [
+        "python"
+      ],
+      "tags": [
+        "AI Application Pipeline | 2025 - Present",
+        "python",
+        "project"
+      ],
+      "organization": "",
+      "date_range": "2025 - Present",
+      "location": "",
+      "tech_stack": [
+        "Python",
+        "ATS scoring",
+        "Retrieval",
+        "LaTeX",
+        "CLI automation"
+      ]
+    },
+    "score": 2.0643,
+    "overlap_keywords": [
+      "python",
+      "ai",
+      "experience"
+    ],
+    "rationale": "Evidence overlaps with python, ai, experience."
+  }
+]

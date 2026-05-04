@@ -1,0 +1,20 @@
+{
+  "basics": {
+    "name": "Your Name",
+    "email": "your@email.com",
+    "phone": "+1 234 567 8901",
+    "location": "City, Country",
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "url": "https://linkedin.com/in/you"
+      },
+      {
+        "network": "GitHub",
+        "url": "https://github.com/you"
+      }
+    ],
+    "summary": "Engineer who builds reliable products, internal platforms, and AI-enabled tooling with measurable business impact."
+  },
+  "resume_text": "Your Name\n\nyour@email.com | +1 234 567 8901 | City, Country\nhttps://linkedin.com/in/you | https://github.com/you\n\nTarget\n\nApplying for **Senior AI Engineer** at **the role:**\n\nSummary\n\nYour Name is an engineer focused on Python, TypeScript, Distributed systems, with evidence across python, fastapi, postgres, docker, observability. This resume is tuned for a senior engineering opportunity with alignment to roles seeking 5+ years of experience.\n\nRole-Aligned Skills\n\nPriority match: python, fastapi, postgres, docker, aws, llm, rag, observability\nProfile strengths: Python, TypeScript, Distributed systems, AI application development, Product-minded execution\nEvidence base: python, fastapi, postgres, docker\n\nSelected Impact\n\narchitected and delivered internal developer tooling that reduced onboarding time by 45% across multiple engineering teams.\ndrove end-to-end backend API and workflow automation projects using Python, FastAPI, Postgres, and Docker.\ndesigned and launched retrieval and ranking workflows for AI applications, including job matching, semantic search, and structured prompting.\nPartnered with product and design peers to ship user-facing automation features with measurable adoption.\narchitected and delivered a local-first pipeline that parses job descriptions, retrieves relevant experience, and generates tailored application materials.\nDesigned scoring logic for ATS alignment using keyword coverage, responsibility overlap, and title alignment.\n\nProject Signals\n\nAi Application Pipeline: architected and delivered a local-first pipeline that parses job descriptions, retrieves relevant experience, and generates tailored application materials."
+}
